@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Торайгыров Университет</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; }
+    header { background:#003366; color:#fff; padding:20px; text-align:center; }
+    nav { background:#0055a5; padding:10px; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    .hero {
+      background:#e5eef8;
+      padding:60px 20px;
+      text-align:center;
+    }
+    .hero h1 { font-size:36px; margin-bottom:10px; }
+    .section { padding:40px 20px; max-width:900px; margin:auto; background:white; margin-top:20px; border-radius:8px; }
+    footer { background:#003366; color:white; text-align:center; padding:15px; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Торайгыров Университет</h1>
+    <p>Официальная информационная страница</p>
+  </header>
+
+  <nav>
+    <a href="#about">Об университете</a>
+    <a href="#programs">Образовательные программы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Добро пожаловать!</h1>
+    <p>Торайгыров Университет — один из ведущих вузов Казахстана</p>
+  </div>
+
+  <section id="about" class="section">
+    <h2>Об университете</h2>
+    <p>Торайгыров Университет — крупное образовательное и научное учреждение, расположенное в городе Павлодар. Университет носит имя казахского поэта и мыслителя Султанмахмута Торайгырова и предлагает современные программы подготовки специалистов.</p>
+  </section>
+
+  <section id="programs" class="section">
+    <h2>Образовательные программы</h2>
+    <ul>
+      <li>Инженерные специальности</li>
+      <li>Информационные технологии</li>
+      <li>Гуманитарные науки</li>
+      <li>Экономика и управление</li>
+    </ul>
+  </section>
+
+  <section id="contacts" class="section">
+    <h2>Контакты</h2>
+    <p><strong>Адрес:</strong> г. Павлодар, ул. Ломова 64</p>
+    <p><strong>Телефон:</strong> +7 (7182) ХХ-ХХ-ХХ</p>
+    <p><strong>Email:</strong> info@tou.edu.kz</p>
+  </section>
+
+  <footer>
+    © 2025 Торайгыров Университет. Учебный сайт.
+  </footer>
+</body>
+</html>
